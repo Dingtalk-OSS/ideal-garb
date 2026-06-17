@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Database backup
+*.db.bak
+*-backup.db
+
+# Export files
+导出/
+
+# IDE
+.vscode/
+.idea/
+*.swp
